@@ -1,7 +1,4 @@
-Bro 😂 your Video 2 notes are 553 lines long. That's way too much for quick revision.
-
-I've condensed them into a compact cheat sheet while preserving every command, important filesystem directory, key concept, and practical experiment.
-Linux for Hackers — Video 2: Quick Revision
+Video 2: Quick Revision
 11 commands · Filesystem · Key concepts
 1. All commands learned
 Command	Purpose
